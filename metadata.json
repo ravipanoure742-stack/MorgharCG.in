@@ -1,0 +1,6 @@
+{
+  "name": "MorGharCG",
+  "description": "Chhattisgarh's verified real estate marketplace for buying, selling, and renting properties across all districts with transparent document checks, privacy-first listings, area conversion tools, and clear fee rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
